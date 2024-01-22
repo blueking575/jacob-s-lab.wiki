@@ -1,0 +1,1 @@
+i made a virtual machine for windows following the steps in the doc
