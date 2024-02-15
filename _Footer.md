@@ -2,3 +2,9 @@ It archives the knowledge of knowing what the capacity is for certain servers, u
 Raid 10  and raid 6
 Raid 10
 Fault tolerance is the allowable number of drives that can completely  fail before lost of data
+1a.  For intel chipsets: SGX,aes:ni, txt,kpt,tme,ram, mpx, cet
+1b.  For intel chipsets: It can be Integrated graphic output, dedicated graphics card 
+1c. For intel chipsets: It’s either integrated on the motherboard or a separate dedicated card installed on the motherboard or externally connected 
+1d. For intel chipsets it’s usually 1 but it is possible for it to be 2 or more 
+It allows you pre calculate and predict of your workload on the chipset before buying it 
+ I9 13900, I7 12700
