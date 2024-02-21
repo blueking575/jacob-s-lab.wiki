@@ -8,3 +8,6 @@ Fault tolerance is the allowable number of drives that can completely  fail befo
 1d. For intel chipsets it’s usually 1 but it is possible for it to be 2 or more 
 It allows you pre calculate and predict of your workload on the chipset before buying it 
  I9 13900, I7 12700
+The clock speed and hyperthreading
+The amount of power it needs, physical l space in the case
+Making sure that it fits the motherboard, making sure that it is very durable, the price
