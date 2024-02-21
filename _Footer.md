@@ -11,3 +11,11 @@ It allows you pre calculate and predict of your workload on the chipset before b
 The clock speed and hyperthreading
 The amount of power it needs, physical l space in the case
 Making sure that it fits the motherboard, making sure that it is very durable, the price
+
+It gives you information on the file such as the list of all the processes that were being run at the time
+A snapshot of all the resources or processes that were being run at the time
+Syntax is the way that you communicate what you want with the program 
+Path is the location of where the file is 
+It uncompressed all of its data and information
+A memory dump is a snapshot of everything running in ram at the time 
+
