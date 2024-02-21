@@ -19,3 +19,5 @@ Path is the location of where the file is
 It uncompressed all of its data and information
 A memory dump is a snapshot of everything running in ram at the time 
 
+Threads which are the allocations from the cpu, TID which is the thread ID, PID which is the process ID and the start address which is the hexadecimal of it’s starting point
+It has the CPU, private bytes, working set, description and company name. Private bytes is the estimate of the memory that can’t be shared with other processors. Working set is the set of pages of the processes that are currently in the physical memory. The company name is who build the program. A description is what the program is, the CPU is the central processing unit that tells you how much of it is being used. 
