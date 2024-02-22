@@ -21,3 +21,8 @@ A memory dump is a snapshot of everything running in ram at the time
 
 Threads which are the allocations from the cpu, TID which is the thread ID, PID which is the process ID and the start address which is the hexadecimal of it’s starting point
 It has the CPU, private bytes, working set, description and company name. Private bytes is the estimate of the memory that can’t be shared with other processors. Working set is the set of pages of the processes that are currently in the physical memory. The company name is who build the program. A description is what the program is, the CPU is the central processing unit that tells you how much of it is being used. 
+
+Postcode are the way the motherboard tells user if something is wrong, the motherboard uses a small speaker to tell the user what the code is
+Bios is the frist thing that comes up when you boot a computer, it’s the basic input/output system. It’s a small chip on the bottom on the motherboard
+A thin client is different in that the harddrive isn’t located locally, it's gonna have the minimum hardware required, a thick client  is a normal computer that has all the basic stuff 
+If it’s gonna give you enough power
