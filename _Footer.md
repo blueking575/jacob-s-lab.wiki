@@ -26,3 +26,10 @@ Postcode are the way the motherboard tells user if something is wrong, the mothe
 Bios is the frist thing that comes up when you boot a computer, it’s the basic input/output system. It’s a small chip on the bottom on the motherboard
 A thin client is different in that the harddrive isn’t located locally, it's gonna have the minimum hardware required, a thick client  is a normal computer that has all the basic stuff 
 If it’s gonna give you enough power
+
+ATX, mini ATX and micro ATX
+LGA, PGA and BGA
+A heat sink removes heat using a mixture of thermal considerations 
+A chassis is the case 
+It is measured in watts we consider it because if we don’t then we might not have enough power to feed the computer
+
