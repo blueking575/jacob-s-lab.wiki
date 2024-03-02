@@ -33,3 +33,7 @@ A heat sink removes heat using a mixture of thermal considerations
 A chassis is the case 
 It is measured in watts we consider it because if we don’t then we might not have enough power to feed the computer
 
+Whois displays ownership information on an internet address
+Zoomit changes the configuration for how the magnifier works
+Diskmon lists how much space is being used by a particular folder
+
