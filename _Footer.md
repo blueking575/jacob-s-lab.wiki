@@ -37,3 +37,6 @@ Whois displays ownership information on an internet address
 Zoomit changes the configuration for how the magnifier works
 Diskmon lists how much space is being used by a particular folder
 
+They might use it to repeatedly start a virus without someone's knowledge 
+It can review or filter the logs so you can narrow down the root cause 
+
