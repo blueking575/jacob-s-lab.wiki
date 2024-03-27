@@ -1,3 +1,4 @@
 They had to go into the register spot
 The registers
 The flags are indicatiors 
+The process name is the name of the application. The process ID is the particular instants of that application. The protocol is the language used to communicate over the internet and the state is it’s current status. The local address is the user’s address and local port is the open socket on the machine. The remote address is where the system is reaching out to and the remote port is the corresponding remote socket. The create time is the time when the process was created and the module name is the executable of that process. The sent packets and bytes are the amount of packets and bytes outgoing and the recv packets and bytes are the number of incoming packets and bytes. 
