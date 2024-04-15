@@ -45,3 +45,12 @@ It can review or filter the logs so you can narrow down the root cause
 Cmdlets are a small program command that are used during scripting for powershell. They are usually named by function, command and sometimes variables separated by a dash
 Its a ps1 so the extension is .ps1 and it’s a plain text file format 
 It allows you to store changing information, many times by the user
+
+Linux is an operating system and it’s different from windows because in windows you gotta click a lot of things because it’s a GUI, when you do linux you gotta put in a lot of commands for it to function. Windows cost money while most linux distributions are free. Windows code is closed source while linux is open source. 
+A package of open source entry software that are used for operating functions. GNU stands GNU’s not unix
+Unix 
+Distro is a linux implementation with a set number of configurations, packages, and software customized based on the targeted user base
+It means being able to boot into one of multiple operating systems
+It’s a software package that contains the executable, configuration files, and information on dependencies
+It’s the administrator and the password is to secure the account
+
