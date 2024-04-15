@@ -40,3 +40,8 @@ Diskmon lists how much space is being used by a particular folder
 They might use it to repeatedly start a virus without someone's knowledge 
 It can review or filter the logs so you can narrow down the root cause 
 
+
+
+Cmdlets are a small program command that are used during scripting for powershell. They are usually named by function, command and sometimes variables separated by a dash
+Its a ps1 so the extension is .ps1 and it’s a plain text file format 
+It allows you to store changing information, many times by the user
