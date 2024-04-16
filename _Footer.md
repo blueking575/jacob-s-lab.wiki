@@ -59,3 +59,8 @@ It starts with a shebang
 To tell the interpreter what shell to use
 It’s because we need the python program to interpret the file within the python program
 
+
+The make was creating data for a binary file using the necessary source code for compilation 
+The source code let’s you know what the program is doing
+The way the program the way created by the human but not the way interpreted by the computer, the source code is written in the programer’s choice of languages 
+A binary is the computer readable of the human’s source code, it is typically operated at the machine code’s level 
