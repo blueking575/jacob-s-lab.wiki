@@ -64,3 +64,7 @@ The make was creating data for a binary file using the necessary source code for
 The source code let’s you know what the program is doing
 The way the program the way created by the human but not the way interpreted by the computer, the source code is written in the programer’s choice of languages 
 A binary is the computer readable of the human’s source code, it is typically operated at the machine code’s level 
+
+Read protects the confidentiality of files by preventing people from reading it
+Write protects the integrity of files by preventing people from writing in it
+If people are allowed to run scripts or run programs at will, they may run something which can permanently disable the machine which will affect availability
