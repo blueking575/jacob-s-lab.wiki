@@ -54,3 +54,8 @@ It means being able to boot into one of multiple operating systems
 It’s a software package that contains the executable, configuration files, and information on dependencies
 It’s the administrator and the password is to secure the account
 
+ Bash uses sh while python uses py
+It starts with a shebang 
+To tell the interpreter what shell to use
+It’s because we need the python program to interpret the file within the python program
+
