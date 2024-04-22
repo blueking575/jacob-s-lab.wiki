@@ -68,3 +68,7 @@ A binary is the computer readable of the human’s source code, it is typically 
 Read protects the confidentiality of files by preventing people from reading it
 Write protects the integrity of files by preventing people from writing in it
 If people are allowed to run scripts or run programs at will, they may run something which can permanently disable the machine which will affect availability
+
+It pulls the password hash off of the file
+It cracks the hash of the password 
+The complexity and length of the plain text word that is the password 
