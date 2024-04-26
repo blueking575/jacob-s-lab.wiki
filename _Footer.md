@@ -72,3 +72,54 @@ If people are allowed to run scripts or run programs at will, they may run somet
 It pulls the password hash off of the file
 It cracks the hash of the password 
 The complexity and length of the plain text word that is the password 
+
+Data Representation and Conversion; information is converted into binary for the computer to be able to interpret. If the computer is unable to understand the data in it’s current form it must be converted
+Conversion = changing data from one form to another
+ Interpret = the action the computer takes when processing information
+Data = information in the computer
+Processors; a CPU that is the brains of the computer that does basic mathematical functions along with logic operations
+CPU = central processing unit
+Logic operations = basic comparisons between data
+Mathematical functions = CPUs are responsible for basic arithmetic operations and comparative statements
+Processes; its a single instance of a computer program or service 
+Threads = a single process 
+Background process = a command or instructions that continues running without prompting the user
+service  = process will utilize some combination of CPU and memory resources in addition to disk or network bandwidth 
+Secondary Storage: any data storage device that holds noncritical data 
+Non volatile storage = computer memory that can retain data or states even after removing the power 
+Volatile memory = a type of computer memory which is not persistent if the power is removed
+External hard drive = a hard disk that sits outside of the computer 
+
+System Integration: taking smaller pieces subsystems and combining them into a larger system 
+Vertical integration = integrating subsystems according to their functionality 
+Star integration = each system is connected to every subsystem
+Horizontal integration = a specialized subsystem which is dedicated to orcastating communication between the others
+System Administration Tools: software that are designed to aid the IT administrator in their job
+Diskmon = disk monitoring software
+Perfmon = performance monitoring software
+IP config = internet protocol configuration
+Input / Output: the way information moves in and out of a computer
+USB = universal serial bus
+PS2 = one of the first IO standard that accompanied the personal computer
+M.2 = next generation form factor input/output device
+Networking: the process of 2 or more systems communicating over shared medium
+TCP = transport control protocol
+IP = internet protocol
+UDP = user datagram protocol
+Scripting: a basic programming syntax used to automate tasks
+Bash scripting = born against shell
+Powershell scripting = windows based scripting interface
+PHP = programming hypertext preprocessor 
+Linux: an open source operating system used as an alternative to windows
+Open source = code thats publicly available and free to utilize 
+Repository = a package storage server used to hold linux packages 
+Linus torvalds  = the inventor of linux 
+Security: the process of keeping a system safe
+Firewall = software or hardware that closes either ports, protocol or programs from accessing a network or the internet 
+Anti virus = software that identifies and removes malware 
+TPM = trusted platform module is a hardware chip that sits on the motherboard and holds a cryptographic key
+Digital forensics:  process of investigating and collecting digital evidence in a way that maintains it’s integrity or admissibility in court
+Non repudiation = provides proof of ownership, integrity or authenticity of data
+DFIR = digital forensics incidents response focuses on maintaining and collecting evidence after an attack
+Deep packet inspection = exploring the details of a single packet to identify critical information 
+
